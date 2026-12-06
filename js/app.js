@@ -98,11 +98,6 @@
     state = loaded.state;
     if (!state) {
       state = RM.newState();
-      try {
-        state.roadmaps.push(RM.roadmapFromFile(state, window.SAMPLE_ROADMAP));
-      } catch (e) {
-        console.error(e);
-      }
     }
   }
   let today = RM.today();
@@ -656,15 +651,7 @@
             'div',
             { class: 'actions' },
             h('button', { class: 'btn primary', onclick: () => roadmapDialog(null) }, icon('plus'), 'New roadmap'),
-            h('button', { class: 'btn', onclick: () => fileInput.click() }, icon('upload'), 'Import .json'),
-            h(
-              'button',
-              {
-                class: 'btn',
-                onclick: () => change(() => state.roadmaps.unshift(RM.roadmapFromFile(state, window.SAMPLE_ROADMAP))),
-              },
-              'Add the sample roadmap'
-            )
+            h('button', { class: 'btn', onclick: () => fileInput.click() }, icon('upload'), 'Import .json')
           )
         )
       );

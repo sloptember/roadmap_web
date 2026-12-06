@@ -63,7 +63,6 @@ index.html        page shell
 css/style.css     all styles (themes use CSS variables)
 js/core.js        data model, storage, Pulse scoring, layout, import/export, Markdown
 js/app.js         screens and interactions
-js/sample.js      the sample roadmap shown on first visit
 assets/icon.png   icon
 ```
 
